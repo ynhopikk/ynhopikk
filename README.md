@@ -1,16 +1,53 @@
-## Hi there 👋
+# 🛡️ About Me
+### Junior Web Developer • JavaScript • HTML • CSS • PHP
 
-<!--
-**ynhopikk/ynhopikk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Junior Web Developer interested in building modern, responsive and functional websites. I enjoy working with web technologies, exploring new solutions and continuously improving my development skills.
 
-Here are some ideas to get you started:
+My main focus is frontend development, with an interest in backend technologies and expanding my knowledge of web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+# ⏳ Experience & Timeline
+
+    🌐 [Present] :: Learning & Developing Web Applications
+    ⚡ [Present] :: JavaScript Development
+    🎨 [Present] :: HTML & CSS — Website Structure and Styling
+    🐘 [Present] :: PHP — Learning Backend Development
+
+---
+
+# 🏆 What I Do
+
+- 🌐 **Web Development:** Building and developing modern websites.
+- 🎨 **Frontend Development:** Creating clean, responsive and user-friendly interfaces.
+- ⚡ **JavaScript:** Developing interactive website features and functionality.
+- 🐘 **PHP Development:** Learning server-side programming and backend logic.
+- 📱 **Responsive Design:** Making websites work across different screen sizes.
+
+---
+
+# 🛠️ Tech Stack
+
+### Frontend & Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+### Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php" />
+</p>
+
+---
+
+# 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nightusio&show_icons=true&hide_border=true&theme=transparent" />
+</p>
+
+---
+
+*Building. Learning. Improving.*
