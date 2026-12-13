@@ -11,8 +11,8 @@ My main focus is frontend development, with an interest in backend technologies 
 
     🌐 [Present] :: Learning & Developing Web Applications
     ⚡ [Present] :: JavaScript Development
-    🎨 [Present] :: HTML & CSS — Website Structure and Styling
-    🐘 [Present] :: PHP — Learning Backend Development
+    🎨 [Present] :: HTML & CSS - Website Structure and Styling
+    🐘 [Present] :: PHP - Learning Backend Development
 
 ---
 
@@ -45,7 +45,7 @@ My main focus is frontend development, with an interest in backend technologies 
 # 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nightusio&show_icons=true&hide_border=true&theme=transparent" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ynhopikk&show_icons=true&hide_border=true&theme=transparent" />
 </p>
 
 ---
